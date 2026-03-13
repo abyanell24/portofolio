@@ -1,0 +1,10 @@
+[
+  {
+    "title": "Uptime Monitor",
+    "description": "Realtime website monitoring dashboard built with Go",
+    "github": "https://github.com/abyanell24/uptime-monitor",
+    "demo": "https://uptime-monitor-production-b8dc.up.railway.app/dashboard/",
+    "image": "images/monitor.jpg",
+    "stack": ["Go","Gin","PostgreSQL"]
+  }
+]
